@@ -1,0 +1,6 @@
+{
+  "name": "2le watch",
+  "description": "A comprehensive movie listing, review, and watchlist application featuring ad placements, integrated Stripe subscriptions, daily viewing limits, and mobile money payment options with 100 UGX premium per episode model.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
